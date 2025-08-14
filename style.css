@@ -130,6 +130,10 @@ body{
     text-align: center;
 }
 
+.rodape__texto{
+    padding-top: 2em;
+}
+
 .rodape__imagem{
     display: block;
     margin: 3em auto;
